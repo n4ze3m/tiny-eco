@@ -1,0 +1,40 @@
+start	the weather is nice today	18 15 25 40 -9
+none	the weather is nice today	0 10 25 40 -9
+start	i think we should go to the store	14 41 22 35 26 29 29 16
+none	i think we should go to the store	0 32 22 35 26 29 29 16
+start	thank you very much for coming	3 42 35 55 27 32
+none	thank you very much for coming	0 39 35 55 27 32
+start	this is a test of the word context table	14 28 27 10 23 26 18 -5 -6
+none	this is a test of the word context table	0 15 27 10 23 26 18 -5 -6
+start	she said that he would be here by noon	11 21 20 27 27 37 5 9 17
+none	she said that he would be here by noon	0 23 20 27 27 37 5 9 17
+start	zqxv is not a word and neither is blorptang	-14 0 17 26 32 11 -1 18 -13
+none	zqxv is not a word and neither is blorptang	0 0 17 26 32 11 -1 18 -13
+start	of the of the of the	11 27 -3 35 -3 35
+none	of the of the of the	0 11 -3 35 -3 35
+start	new york city is a big place	4 59 47 8 21 28 14
+none	new york city is a big place	0 49 47 8 21 28 14
+start	i don't know what you're talking about	14 31 51 32 26 39 47
+none	i don't know what you're talking about	0 25 51 32 26 39 47
+start	the quick brown fox jumps over the lazy dog	18 -4 27 67 70 22 21 13 40
+none	the quick brown fox jumps over the lazy dog	0 1 27 67 70 22 21 13 40
+start	we are going to talk about machine learning	13 26 38 39 32 45 -6 60
+none	we are going to talk about machine learning	0 19 38 39 32 45 -6 60
+start	one two three four five six seven eight nine ten	9 20 50 50 50 52 52 52 53 50
+none	one two three four five six seven eight nine ten	0 15 50 50 50 52 52 52 53 50
+start	good morning everyone and welcome back	7 54 40 20 51 40
+none	good morning everyone and welcome back	0 39 40 20 51 40
+start	it's	9
+none	it's	0
+start	a	13
+none	a	0
+start	there are many ways to cook an egg	11 34 34 41 26 4 -7 21
+none	there are many ways to cook an egg	0 25 34 41 26 4 -7 21
+start	please open the file and read the first line	1 13 25 33 16 0 26 23 20
+none	please open the file and read the first line	0 16 25 33 16 0 26 23 20
+start	united states of america	2 60 18 61
+none	united states of america	0 50 18 61
+start	what time does the train leave tomorrow	10 16 33 29 5 -7 12
+none	what time does the train leave tomorrow	0 13 33 29 5 -7 12
+start	he's been working on it since last year	1 36 33 35 23 5 18 52
+none	he's been working on it since last year	0 31 33 35 23 5 18 52

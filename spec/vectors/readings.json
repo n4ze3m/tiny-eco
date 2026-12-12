@@ -1,0 +1,119 @@
+[
+ {
+  "file": "a.ecv",
+  "kind": "file",
+  "seconds": 3.31,
+  "encoder_passes": 1,
+  "with_table": "the weather is nice today so we are going for a walk by the river",
+  "alone": "the weather is nice today so we are going for a walk by the river",
+  "sha256": "c44313ada573b684e174bb621073e4a42d6c1487369c238dfc9bb0e25ace4e0d"
+ },
+ {
+  "file": "b.ecv",
+  "kind": "file",
+  "seconds": 2.83,
+  "encoder_passes": 1,
+  "with_table": "please open the file and read the first line out loud",
+  "alone": "please open the file and read the first line out loud",
+  "sha256": "e68c4d6f2aa765dbb71b5583752e14273b2868f2eff22e22d7998e0fc8bd440d"
+ },
+ {
+  "file": "c.ecv",
+  "kind": "file",
+  "seconds": 2.53,
+  "encoder_passes": 1,
+  "with_table": "i think the meeting starts at nine tomorrow morning",
+  "alone": "i think the meeting starts at nine tomorrow morning",
+  "sha256": "afa59be86ff9ff0c16da1cab262c74806d5634208b0cab580c8097c6b3dccc37"
+ },
+ {
+  "file": "d.ecv",
+  "kind": "file",
+  "seconds": 2.75,
+  "encoder_passes": 1,
+  "with_table": "she has been working on this project since last year",
+  "alone": "she has been working on this project since last year",
+  "sha256": "33cf9c1b5fef5fe376754fdfcdb36a18957b7e85814f8393d9091b6bfea605cc"
+ },
+ {
+  "file": "e.ecv",
+  "kind": "file",
+  "seconds": 2.92,
+  "encoder_passes": 1,
+  "with_table": "thank you very much for coming and welcome back everyone",
+  "alone": "thank you very much for coming and welcome back everyone",
+  "sha256": "90dec46e7ca212c97536508b086bc37dd2b1faed9e1d30a02bd90e1e87d7aea6"
+ },
+ {
+  "file": "f.ecv",
+  "kind": "file",
+  "seconds": 3.23,
+  "encoder_passes": 1,
+  "with_table": "there are many ways to cook an egg but this one is my favorite",
+  "alone": "there are many ways to cook an egg but this one is my favorite",
+  "sha256": "086184b3d18e5bb39f8db2bdf35e7225deb6231790bd768e84692f3fbc77456c"
+ },
+ {
+  "file": "long.ecv",
+  "kind": "file",
+  "seconds": 34.45,
+  "encoder_passes": 2,
+  "with_table": "this is a longer recording that is used to test how the reader cuts audio into pieces the first part talks about the weather it was raining all morning and the streets were wet and quiet in the afternoon the sun came out and people went back to the park the second part talks about food we made soup with carrots onions in a little bit of pepper after dinner we washed the dishes and listen to the radio the third part is about travel the train leaves at seven in the morning and arrives before noon do not forget your ticket and your coat the weather is nice today so we are going for a walk by the river please open the file and read the first line out loud",
+  "alone": "this is a longer recording that is used to test how the reader cuts audio into pieces the first part talks about the weather it was raining all morning and the streets were wet and quiet in the afternoon the sun came out and people went back to the park the second part talks about food we made soup with carrots onions in a little bit of pepper after dinner we washed the dishes and listen to the radio the third part is about travel the train leaves at seven in the morning and arrives before noon do not forget your ticket and your coat the weather is nice today so we are going for a walk by the river please open the file and read the first line out loud",
+  "sha256": "e0092fc9e48810f5b3ca0dfc530c2acaab5b3e483890f0d0a78db8a09087ce4f"
+ },
+ {
+  "file": "noisy-f.ecv",
+  "kind": "file",
+  "seconds": 3.23,
+  "encoder_passes": 1,
+  "with_table": "there are many ways to pick an egg but this one is my favorite",
+  "alone": "there are many ways to pick an egg but this one is my favor",
+  "sha256": "9acfbc075e563db2e6686cb671ffb2e684e815b5f540ce0d00e222557e48557f"
+ },
+ {
+  "file": "noisy-long.ecv",
+  "kind": "file",
+  "seconds": 34.45,
+  "encoder_passes": 2,
+  "with_table": "this is a longer recording that is used to test how the reader touched audio into pieces the first part talked about the weapon it was raining all morning and the streets were wet and quiet in the afternoon the sun came out and people went back to the park the second part talks about food we made super carris onions in a little bit of pepper after dinner we watched the dishes and listen to the radio the third part is about traveling the train leaves at seven in the morning and arrived before noon do not forget your ticket in your coat the weather is nice today so we are going for a walk by the river please open the file and read the first line out last",
+  "alone": "this is a longer recording that is used to test how the reader touched audio into the the first part talked about the weapon it was raining all morning and the streets were wet and quiet in the afternoon the sun came out and people went back to the park the second part talks about free we made super paris onions in a little bit of pepper after dinner we watched the dishes and listen to the radio the third part is about travel the train leaves at seven in the morning and arrived before noon do not forget your ticket in your coat the weather is nice today so we are going for a walk by the river please open the file and read the first line out last",
+  "sha256": "bba82aba50a740da7ba3442a280ca303742f2ed84a71bc0c26e8fc74aef28a7c"
+ },
+ {
+  "file": "live-a.ecv",
+  "kind": "live",
+  "seconds": 3.31,
+  "encoder_passes": 9,
+  "with_table": "the weather is nice today so we are going for a walk by the river",
+  "alone": "the weather is nice today so we are going for a walk by the river",
+  "sha256": "71d57cdca128709d6a3d4eb94c6e9999ff392999c9a193564ec7c2ea375f9c5c"
+ },
+ {
+  "file": "live-c.ecv",
+  "kind": "live",
+  "seconds": 2.53,
+  "encoder_passes": 7,
+  "with_table": "i think the meeting starts at nine tomorrow morning",
+  "alone": "i think the meeting starts at nine tomorrow morning",
+  "sha256": "a58f2e87e11f888e9db6642ac0dc43d09999eba95d96e2eeb18d466221bf4769"
+ },
+ {
+  "file": "live-e.ecv",
+  "kind": "live",
+  "seconds": 2.92,
+  "encoder_passes": 8,
+  "with_table": "thank you very much for coming and welcome back everyone",
+  "alone": "thank you very much for coming and welcome back everyone",
+  "sha256": "2e9c987a93b443607d2b5c58c9040365098837c14cf8c2f11e559564f1dfc6dd"
+ },
+ {
+  "file": "live-noisy-b.ecv",
+  "kind": "live",
+  "seconds": 2.83,
+  "encoder_passes": 8,
+  "with_table": "please open the file and read the first line out loud",
+  "alone": "please open the file and read the first line out lab",
+  "sha256": "58abe6424383b5db480857ea15797ac40ad9880a948f671f76c864b0cff7a481"
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "tiny-eco",
+  "version": "1.0.0",
+  "description": "A 9.9M-parameter English speech recognizer for one CPU thread",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "check": "node spec/check_vectors.mjs tiny-eco"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.31.1"
+  }
+}

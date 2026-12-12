@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 600" width="1040" height="600" font-family="Helvetica, Arial, sans-serif" fill="#15181d">
+<title>tiny-eco: Logit-Residual Label-Context CTC and the reader</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2b2f36"/></marker></defs>
+<rect width="1040" height="600" rx="14" fill="#ffffff"/>
+<rect x="16" y="50" width="1008" height="250" rx="12" fill="none" stroke="#c7d3ee" stroke-width="1.2"/>
+<text x="30" y="38" font-size="17" font-weight="700">Logit-Residual Label-Context CTC</text>
+<text x="30" y="72" font-size="12.5" fill="#3565c9" font-weight="600">LEARNED WEIGHTS · 9,947,502 PARAMETERS · ONE ENCODER PASS</text>
+<rect x="16" y="330" width="1008" height="200" rx="12" fill="none" stroke="#d9dbe0" stroke-width="1.2"/>
+<text x="30" y="352" font-size="12.5" fill="#565c66" font-weight="600">THE READER · PLAIN CODE AND STORED DATA, NO LEARNED WEIGHTS</text>
+<rect x="30" y="140" width="110" height="64" rx="10" fill="#ffffff" stroke="#565c66" stroke-width="1.5"/>
+<text x="85.0" y="168" text-anchor="middle" font-size="15" font-weight="600">Audio</text>
+<text x="85.0" y="186" text-anchor="middle" font-size="12.5" fill="#3d434c">16 kHz mono</text>
+<rect x="165" y="140" width="120" height="64" rx="10" fill="#ffffff" stroke="#565c66" stroke-width="1.5"/>
+<text x="225.0" y="168" text-anchor="middle" font-size="15" font-weight="600">Log-mel</text>
+<text x="225.0" y="186" text-anchor="middle" font-size="12.5" fill="#3d434c">80 bands · 10 ms</text>
+<rect x="310" y="122" width="160" height="100" rx="10" fill="#eaf1ff" stroke="#3565c9" stroke-width="1.5"/>
+<text x="390.0" y="150" text-anchor="middle" font-size="15" font-weight="600">Encoder</text>
+<text x="390.0" y="168" text-anchor="middle" font-size="12.5" fill="#3d434c">16 layers · 160 wide</text>
+<text x="390.0" y="186" text-anchor="middle" font-size="12.5" fill="#3d434c">one row per 40 ms</text>
+<text x="390.0" y="204" text-anchor="middle" font-size="12.5" fill="#3d434c">9,787,616</text>
+<rect x="510" y="92" width="180" height="58" rx="10" fill="#eaf1ff" stroke="#3565c9" stroke-width="1.5"/>
+<text x="600.0" y="117" text-anchor="middle" font-size="15" font-weight="600">CTC layer</text>
+<text x="600.0" y="135" text-anchor="middle" font-size="12.5" fill="#3d434c">base scores for 256 pieces</text>
+<rect x="510" y="196" width="180" height="58" rx="10" fill="#eaf1ff" stroke="#3565c9" stroke-width="1.5"/>
+<text x="600.0" y="221" text-anchor="middle" font-size="15" font-weight="600">Local attention</text>
+<text x="600.0" y="239" text-anchor="middle" font-size="12.5" fill="#3d434c">7 nearby rows · 20,494</text>
+<rect x="730" y="178" width="190" height="94" rx="10" fill="#eaf1ff" stroke="#3565c9" stroke-width="1.5"/>
+<text x="825.0" y="203" text-anchor="middle" font-size="15" font-weight="600">Label-context head</text>
+<text x="825.0" y="221" text-anchor="middle" font-size="12.5" fill="#3d434c">row + last 2 pieces</text>
+<text x="825.0" y="239" text-anchor="middle" font-size="12.5" fill="#3d434c">+ was the last frame a piece?</text>
+<text x="825.0" y="257" text-anchor="middle" font-size="12.5" fill="#3d434c">139,392</text>
+<circle cx="965" cy="121" r="15" fill="#ffffff" stroke="#2b2f36" stroke-width="1.6"/>
+<text x="965" y="127" text-anchor="middle" font-size="19" font-weight="600">+</text>
+<path d="M140,172 L165,172" fill="none" stroke="#2b2f36" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M285,172 L310,172" fill="none" stroke="#2b2f36" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M470,150 L490,150 L490,121 L510,121" fill="none" stroke="#2b2f36" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M470,196 L490,196 L490,225 L510,225" fill="none" stroke="#2b2f36" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M690,225 L730,225" fill="none" stroke="#2b2f36" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M690,121 L950,121" fill="none" stroke="#2b2f36" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="820" y="113" text-anchor="middle" font-size="12" fill="#3d434c">base scores</text>
+<path d="M920,225 L965,225 L965,136" fill="none" stroke="#2b2f36" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="957" y="190" text-anchor="end" font-size="12" fill="#3d434c">residual</text>
+<path d="M980,121 L1004,121 L1004,316 L760,316 L760,388" fill="none" stroke="#2b2f36" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="880" y="310" text-anchor="middle" font-size="12" fill="#3d434c">scores for each frame and each candidate</text>
+<rect x="360" y="372" width="230" height="58" rx="10" fill="#fff3dc" stroke="#b97a10" stroke-width="1.5"/>
+<text x="475.0" y="397" text-anchor="middle" font-size="15" font-weight="600">Word list</text>
+<text x="475.0" y="415" text-anchor="middle" font-size="12.5" fill="#3d434c">200,484 words with counts · 1 MB</text>
+<rect x="360" y="452" width="230" height="58" rx="10" fill="#fff3dc" stroke="#b97a10" stroke-width="1.5"/>
+<text x="475.0" y="477" text-anchor="middle" font-size="15" font-weight="600">Word-context table</text>
+<text x="475.0" y="495" text-anchor="middle" font-size="12.5" fill="#3d434c">word pairs and triples · 10 MB</text>
+<rect x="650" y="388" width="220" height="106" rx="10" fill="#f0f1f3" stroke="#565c66" stroke-width="1.5"/>
+<text x="760.0" y="419" text-anchor="middle" font-size="15" font-weight="600">Prefix search</text>
+<text x="760.0" y="437" text-anchor="middle" font-size="12.5" fill="#3d434c">keeps the best candidate texts,</text>
+<text x="760.0" y="455" text-anchor="middle" font-size="12.5" fill="#3d434c">sums their alignments,</text>
+<text x="760.0" y="473" text-anchor="middle" font-size="12.5" fill="#3d434c">scores each finished word</text>
+<rect x="910" y="409" width="90" height="64" rx="10" fill="#ffffff" stroke="#565c66" stroke-width="1.5"/>
+<text x="955.0" y="446" text-anchor="middle" font-size="15" font-weight="600">Text</text>
+<path d="M590,401 L620,401 L620,424 L650,424" fill="none" stroke="#2b2f36" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M590,481 L620,481 L620,458 L650,458" fill="none" stroke="#2b2f36" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M870,441 L910,441" fill="none" stroke="#2b2f36" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M700,388 L700,290 L825,290 L825,272" fill="none" stroke="#2b2f36" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="690" y="286" text-anchor="end" font-size="12" fill="#3d434c">each candidate's last two pieces</text>
+<rect x="30" y="556" width="16" height="16" rx="4" fill="#eaf1ff" stroke="#3565c9" stroke-width="1.5"/><text x="54" y="569" font-size="12.5">learned weights</text>
+<rect x="180" y="556" width="16" height="16" rx="4" fill="#fff3dc" stroke="#b97a10" stroke-width="1.5"/><text x="204" y="569" font-size="12.5">stored data, shipped with the model</text>
+<rect x="440" y="556" width="16" height="16" rx="4" fill="#f0f1f3" stroke="#565c66" stroke-width="1.5"/><text x="464" y="569" font-size="12.5">code</text>
+</svg>
